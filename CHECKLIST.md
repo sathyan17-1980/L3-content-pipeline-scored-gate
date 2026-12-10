@@ -38,4 +38,4 @@ If you cannot yet say in a number how good your AI's output is, start here: writ
 
 ---
 
-*From the free lightning lesson "A Content Pipeline That Won't Ship Junk" and The Plain-Language AI Series - one plain-language AI idea a week, for the people who have to ship the thing and keep it working.*
+*From the free lightning lesson ["A Content Pipeline That Won't Ship Junk"](https://maven.com/p/c1e644/a-content-pipeline-that-won-t-ship-junk?utm_source=repo&utm_medium=checklist&utm_campaign=quality-number) and The Plain-Language AI Series - one plain-language AI idea a week, for the people who have to ship the thing and keep it working.*
