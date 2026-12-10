@@ -13,6 +13,8 @@ That Won't Ship Junk."** Once your agent can *publish*, "looked good" stops bein
 a vibe and becomes a liability — because the thing that judged the output is the
 same model that wrote it. This harness makes "done" a number, not a mood.
 
+**New here? Start with [`CHECKLIST.md`](CHECKLIST.md)** - the one-page "ship bar" checklist for turning "good enough" into a number, then run the code below.
+
 ## What it is
 
 ~70 lines of Python, no dependencies. You bring a `Scorer` (any callable that
