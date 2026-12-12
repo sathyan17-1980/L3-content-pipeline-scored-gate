@@ -74,9 +74,10 @@ tuning is the skill — and it's what the paid cohort builds, on your own conten
 
 ## License
 
-**Source-available, no-resale — NOT MIT.** Use/modify/deploy it anywhere,
-including in your own commercial products; you may **not** resell it as a
-standalone product or bundle it into a competing paid course. See [`LICENSE`](LICENSE).
+**MIT-licensed — free to use.** Use, copy, modify, and deploy it anywhere,
+including in your own commercial products. The only ask: keep the copyright
+notice. The paid course materials are separate and not covered by this license.
+See [`LICENSE`](LICENSE).
 
 © 2026 Sathyan Nandagopal ([sathyan.ai](https://sathyan.ai)) · the full free
 lesson series: <https://maven.com/sathyan-nandagopal>
