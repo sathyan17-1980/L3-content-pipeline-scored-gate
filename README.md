@@ -15,6 +15,13 @@ same model that wrote it. This harness makes "done" a number, not a mood.
 
 **New here? Start with [`CHECKLIST.md`](CHECKLIST.md)** - the one-page "ship bar" checklist for turning "good enough" into a number, then run the code below.
 
+## More free, plain-language AI lessons
+
+This gate is the take-home from one lesson in a free, live series, for people who have to ship AI and keep it working. Two free ways to get the rest:
+
+- **See the next live lesson** - https://maven.com/sathyan-nandagopal?utm_source=github&utm_medium=readme&utm_campaign=scored-gate-cta
+- **Get one plain-language AI idea a week** (newsletter) - https://sathyanai.substack.com/subscribe?utm_source=github&utm_medium=readme&utm_campaign=scored-gate-cta
+
 ## What it is
 
 ~70 lines of Python, no dependencies. You bring a `Scorer` (any callable that
@@ -79,5 +86,4 @@ including in your own commercial products. The only ask: keep the copyright
 notice. The paid course materials are separate and not covered by this license.
 See [`LICENSE`](LICENSE).
 
-© 2026 Sathyan Nandagopal ([sathyan.ai](https://sathyan.ai)) · the full free
-lesson series: <https://maven.com/sathyan-nandagopal>
+© 2026 Sathyan Nandagopal ([sathyan.ai](https://sathyan.ai)) · free live lessons: <https://maven.com/sathyan-nandagopal> · weekly newsletter: <https://sathyanai.substack.com/subscribe>
