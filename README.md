@@ -20,7 +20,7 @@ same model that wrote it. This harness makes "done" a number, not a mood.
 This gate is the take-home from one lesson in a free, live series, for people who have to ship AI and keep it working. Two free ways to get the rest:
 
 - **See the next live lesson** - https://maven.com/sathyan-nandagopal?utm_source=github&utm_medium=readme&utm_campaign=scored-gate-cta
-- **Get one plain-language AI idea a week** (newsletter) - https://sathyanai.substack.com/subscribe?utm_source=github&utm_medium=readme&utm_campaign=scored-gate-cta
+- **Get one plain-language AI idea most weeks** (newsletter) - https://sathyanai.substack.com/subscribe?utm_source=github&utm_medium=readme&utm_campaign=scored-gate-cta
 
 ## What it is
 
@@ -86,4 +86,4 @@ including in your own commercial products. The only ask: keep the copyright
 notice. The paid course materials are separate and not covered by this license.
 See [`LICENSE`](LICENSE).
 
-© 2026 Sathyan Nandagopal ([sathyan.ai](https://sathyan.ai)) · free live lessons: <https://maven.com/sathyan-nandagopal> · weekly newsletter: <https://sathyanai.substack.com/subscribe>
+© 2026 Sathyan Nandagopal ([sathyan.ai](https://sathyan.ai)) · free live lessons: <https://maven.com/sathyan-nandagopal> · newsletter: <https://sathyanai.substack.com/subscribe>
